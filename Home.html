@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="Home.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com"> -->
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"> -->
+     <style>
+          :root{
+    --navy:#2b3a55;
+    --green:#8dc63f;
+    --green-dark:#7ab62f;
+    --gray-bg:#f4f4f4;
+  }
+  body{
+    font-family:'Poppins', sans-serif;
+    color:#333;
+  }
+        h1,h2,h3,h4,h5{
+         font-weight:700;
+       }
+       .btn-green{
+         background-color:var(--green);
+         border-color:var(--green);
+         color:#fff;
+         font-weight:700;
+         letter-spacing:.5px;
+         padding:14px 30px;
+         text-transform:uppercase;
+       }
+       .btn-green:hover{
+         background-color:var(--green-dark);
+         border-color:var(--green-dark);
+         color:#fff;
+       }
+       .btn-navy{
+         background-color:var(--navy);
+         border-color:var(--navy);
+         color:#fff;
+         font-weight:700;
+         letter-spacing:.5px;
+         padding:14px 30px;
+         text-transform:uppercase;
+       }
+       .btn-navy:hover{
+         background-color:#1f2b40;
+         border-color:#1f2b40;
+         color:#fff;
+       }
+     </style>
+</head>
+<body>
+    <div class="topbar d-flex flex-wrap justify-content-between align-items-center px-4 py-2">
+  <div class="d-flex flex-wrap align-items-center gap-4 py-1">
+    <span class="d-flex align-items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16" style="color:var(--green)">
+        <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+      </svg>
+      96 Ernser Vista Suite 437, NY US
+    </span>
+    <span class="d-flex align-items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16" style="color:var(--green)">
+        <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+      </svg>
+      (123) 456-78-910
+    </span>
+    <span class="d-flex align-items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16" style="color:var(--green)">
+        <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.809-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/>
+      </svg>
+      Info@colorlib.com
+    </span>
+  </div>
+  <div class="lang-select d-flex align-items-center gap-2 py-2">
+    ENGLISH
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+    </svg>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg py-3 px-4 bg-white">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <span class="brand-icon">$</span>
+      Loan<span class="brand-day">day.</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center gap-lg-2">
+        <li  class="nav-item"><a class="nav-link nav-link-custom" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Services</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Contact</a></li>
+        <li style="background-color: #8DC63F;padding: 0.3rem 0.3rem;border-radius: 25px;" class="nav-item ms-lg-3"><a class="btn btn-login-nav" style="font-weight: 650; color: #fff;" href="/login.html">Login</a></li>
+        <li class="nav-item ms-lg-3 d-flex align-items-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="search-icon bi bi-search" viewBox="0 0 16 16">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+          </svg>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- HERO SECTION -->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-5 mb-lg-0">
+        <h1>Find The Best<br>Monthly Payment</h1>
+        <p class="lead my-4">Apply for our business loan in minutes, without painful paperwork or long waiting times.</p>
+        <div class="d-flex gap-3 flex-wrap">
+          <button class="btn btn-green">Get Start</button>
+          <button class="btn btn-navy">How It Work</button>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="quote-card">
+          <h2 class="mb-4">How much do you need</h2>
+          <div class="row">
+            <div class="col-md-6 mb-4">
+              <label>Amount of money ($):</label>
+              <input type="text" class="form-control">
+            </div>
+            <div class="col-md-6 mb-4">
+              <label>How long for (day):</label>
+              <input type="text" class="form-control">
+            </div>
+            <div class="col-12 mb-4">
+              <label>Repayment:</label>
+              <textarea class="form-control"></textarea>
+            </div>
+            <div class="col-md-6 mb-4">
+              <label>Name:</label>
+              <input type="text" class="form-control">
+            </div>
+            <div class="col-md-6 mb-4">
+              <label>Phone:</label>
+              <input type="text" class="form-control">
+            </div>
+            <div class="col-12">
+              <button class="btn btn-green w-100">Get Your Loan Now!</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST SECTION -->
+<section class="trust-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <h2 class="mb-4">Thousands Of Customers Trust Our Company</h2>
+        <p class="text-muted mb-4">The brochure must grab a viewer's attention and hold it long enough to deliver the pertinent information. How do you grab your customers' attention with just a piece</p>
+        <div class="row g-4 mb-4">
+          <div class="col-sm-6">
+            <h5 class="fw-bold">Our Company</h5>
+            <p class="text-muted">You could try by giving the viewer paper cut, but that's not the kind of attention</p>
+          </div>
+          <div class="col-sm-6">
+            <h5 class="fw-bold">Our Vision</h5>
+            <p class="text-muted">The brochure must grab a viewer's attention and hold it long enough to</p>
+          </div>
+        </div>
+        <button class="btn btn-green">Learn More</button>
+      </div>
+      <div class="col-lg-6">
+        <img src="https://loandays.netlify.app/assets/Teams-working-sFmP4jhV.jpg" alt="customers">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOAN TYPES -->
+<div class="loan-types">
+  <div class="loan-col" style="background-image:url('https://images.unsplash.com/photo-1575543419095-0b090628213f?q=80&w=800&auto=format&fit=crop');">
+    <div class="txt"><div class="num">01.</div><h4>Personal Loan</h4></div>
+  </div>
+  <div class="loan-col" style="background-image:url('https://images.unsplash.com/photo-1487338875411-8880f74114a2?q=80&w=800&auto=format&fit=crop');">
+    <div class="txt"><div class="num">02.</div><h4>Business Loan</h4></div>
+  </div>
+  <div class="loan-col" style="background-image:url('https://images.unsplash.com/photo-1661956602868-6ae368943878?q=80&w=800&auto=format&fit=crop');">
+    <div class="txt"><div class="num">03.</div><h4>Education Loan</h4></div>
+  </div>
+  <div class="loan-col" style="background-image:url('https://images.unsplash.com/photo-1536236502598-7dd171f8e852?q=80&w=800&auto=format&fit=crop');">
+    <div class="txt"><div class="num">04.</div><h4>Commercial Loan</h4></div>
+  </div>
+  <div class="loan-col" style="background-image:url('https://images.unsplash.com/photo-1609087039984-8b13e8a3e658?q=80&w=800&auto=format&fit=crop');">
+    <div class="txt"><div class="num">05.</div><h4>Health Loan</h4></div>
+  </div>
+</div>
+
+<!-- WHY CHOOSE US -->
+<section class="why-section">
+  <div class="container">
+    <h2>Why People Choose Us</h2>
+    <p class="sub">This question should make the viewer want to open the brochure to learn more.</p>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1010 10A10 10 0 0012 2zm1 15h-2v-2h2zm0-4h-2V7h2z"/></svg></div>
+          <h5>Quick &amp; Easy</h5>
+          <p>Typography should be relevant and thought out. Type is so strong that it can</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M20 4H4v2h16zm0 4H4v10h16z"/></svg></div>
+          <h5>Absolute Security</h5>
+          <p>Typography should be relevant and thought out. Type is so strong that it can</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M1 21h4V9H1zm22-11a2 2 0 00-2-2h-6.31l.95-4.57.03-.32a1.5 1.5 0 00-.44-1.06L14.17 1 7.59 7.59A2 2 0 007 9v10a2 2 0 002 2h9a2 2 0 001.84-1.21l3-7A2 2 0 0023 12z"/></svg></div>
+          <h5>Quick Approval</h5>
+          <p>Typography should be relevant and thought out. Type is so strong that it can</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg></div>
+          <h5>Low Interest Rates</h5>
+          <p>Typography should be relevant and thought out. Type is so strong that it can</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5z"/></svg></div>
+          <h5>Personal Security</h5>
+          <p>Typography should be relevant and thought out. Type is so strong that it can</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="why-card">
+          <div class="why-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1010 10A10 10 0 0012 2zm1 15h-2v-2h2zm0-4h-2V7h2z"/></svg></div>
+          <h5>Disbursement Day</h5>
+          <p>Typography should be relevant and thought out. Type is so strong that it can</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REQUEST A CALL BACK -->
+<section class="callback-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <h3>Request A Call Back</h3>
+        <p>Posters had been a very beneficial marketing tool because it had paved to deliver an effective message that conveyed customer's attention.</p>
+        <a href="#" class="contact-link">CONTACT US</a>
+      </div>
+      <div class="col-lg-6">
+        <div class="row">
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Name">
+          </div>
+          <div class="col-md-6">
+            <input type="email" class="form-control" placeholder="Email">
+          </div>
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Phone">
+          </div>
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Services">
+          </div>
+          <div class="col-12">
+            <button class="btn btn-green">Submit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <h2>What Customers Are Saying</h2>
+    <p class="sub">Lorem Ipsum is simply dummy text of the printing and typesetting</p>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testi-card">
+          <img src="https://i.pravatar.cc/150?img=47" alt="Gussie Williamson">
+          <h5>Gussie Williamson</h5>
+          <div class="role">CEO Colorlib</div>
+          <p>Thereby, choosing the right business card design is important and requires careful considerations.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testi-card">
+          <img src="https://i.pravatar.cc/150?img=12" alt="James Santos">
+          <h5>James Santos</h5>
+          <div class="role">CEO Colorlib</div>
+          <p>You need to pay special attention to the type of colors in your business cards.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testi-card">
+          <img src="https://i.pravatar.cc/150?img=32" alt="Birdie Hamilton">
+          <h5>Birdie Hamilton</h5>
+          <div class="role">CEO Colorlib</div>
+          <p>Ensure that the details of your business card are up to date before distributing.</p>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-dots">
+      <span class="active"></span>
+      <span></span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-6 col-md-3">
+        <div class="icon">💼</div>
+        <h3>2100+</h3>
+        <p>Successful Loan Approval</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="icon">👍</div>
+        <h3>99%</h3>
+        <p>Customer Satisfaction</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="icon">📍</div>
+        <h3>90+</h3>
+        <p>Office National Partners</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="icon">🏆</div>
+        <h3>70+</h3>
+        <p>Award Certificate</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LATEST POST -->
+<section class="latest-post">
+  <div class="container">
+    <h2 class="mb-5">Latest Post</h2>
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="post-card">
+          <!-- <img src="https://images.unsplash.com/photo-1738190228336-aa4cf73874b7?q=80&w=800&auto=format&fit=crop" alt="post1"> -->
+          <h5>Get Best Advertiser In Your Side</h5>
+          <p>The StarTribune doesn't just hand out the responsibility of informing their community's citizenry on a daily basis to just anyone...</p>
+          <div class="post-author">
+            <img src="https://i.pravatar.cc/150?img=45" alt="May Cain">
+            <div>
+              <span class="name">May Cain</span>
+              <span class="date">19th March, 2019</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="post-card">
+          <!-- <img src="https://images.unsplash.com/photo-1686061593213-98dad7c599b9?q=80&w=800&auto=format&fit=crop" alt="post2"> -->
+          <h5>Internet Advertising Trends You</h5>
+          <p>Nope, I had to interview for this job. And I tell you, I was magnificent, so much so that, as you know, I got the position...</p>
+          <div class="post-author">
+            <img src="https://i.pravatar.cc/150?img=48" alt="May Cain">
+            <div>
+              <span class="name">May Cain</span>
+              <span class="date">19th March, 2019</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <div class="post-card">
+          <!-- <img src="https://images.unsplash.com/photo-1624567881801-a5a85867d990?q=80&w=800&auto=format&fit=crop" alt="post3"> -->
+          <h5>Improve Your Business Cards</h5>
+          <p>Upon completion of the interview the gentleman that was to give me my first opportunity at financial freedom...</p>
+          <div class="post-author">
+            <img src="https://i.pravatar.cc/150?img=49" alt="May Cain">
+            <div>
+              <span class="name">May Cain</span>
+              <span class="date">19th March, 2019</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="btn btn-green mt-5 view">View More</button>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <!-- Offices / Contact strip -->
+  <div class="footer-top py-5">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <h5 class="footer-heading mb-3">New York Office</h5>
+          <p class="footer-text mb-0">917 Atlantic Lane, Strongsville, NY, United State</p>
+        </div>
+        <div class="col-lg-4">
+          <h5 class="footer-heading mb-3">New Jersey Office</h5>
+          <p class="footer-text mb-0">1 Walnut Court, East Orange, NJ, United State</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <h5 class="footer-heading mb-3">Contact Us Now!</h5>
+          <p class="footer-phone mb-0">(+12) 345-678-910</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main footer -->
+  <div class="footer-main py-5">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row gy-5">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="footer-logo-icon">$</span>
+            <span class="footer-brand">Loan<span class="brand-day">day.</span></span>
+          </div>
+          <p class="footer-desc">Please remember though that how far you go is up to you. There is no substitute for your own work and effort in succeeding in this business.</p>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6 class="footer-col-title mb-4">Services</h6>
+          <a href="#" class="footer-link mb-3">Personal Loans</a>
+          <a href="#" class="footer-link mb-3">Business Loans</a>
+          <a href="#" class="footer-link mb-3">Online Cash Loans</a>
+          <a href="#" class="footer-link">Cash Advance</a>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6 class="footer-col-title mb-4">Socials</h6>
+          <a href="#" class="footer-link mb-3">Facebook</a>
+          <a href="#" class="footer-link mb-3">Instagram</a>
+          <a href="#" class="footer-link mb-3">Twitter</a>
+          <a href="#" class="footer-link">Skype</a>
+        </div>
+        <div class="col-lg-4 col-md-4">
+          <h6 class="footer-col-title mb-4">Open Hours</h6>
+          <p class="footer-text">We work all days a week, Please contact us for any inquiry.</p>
+          <p class="footer-text mb-2">Monday - Friday: 11:00 am - 8:00 pm</p>
+          <p class="footer-text mb-2">Saturday: 10:00 am - 6:00 pm</p>
+          <p class="footer-text mb-0">Sunday: 11:00 am - 6:00 pm</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom py-4">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row align-items-center gy-3">
+        <div class="col-lg-6">
+          <a href="#" class="footer-bottom-link">Terms of use</a>
+          <span class="footer-bottom-link mx-2">|</span>
+          <a href="#" class="footer-bottom-link">Privacy Policy</a>
+          <span class="footer-bottom-link mx-2">|</span>
+          <a href="#" class="footer-bottom-link">Community</a>
+        </div>
+        <div class="col-lg-6 text-lg-end footer-credit">
+          Copyright &copy;2026 All rights reserved | This template is made with <span style="color:#e0525c;">&#9829;</span> by <a href="#">Femado</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
