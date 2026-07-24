@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+.container{
+    /* border: 3px solid; */
+    /* border-color: black; */
+    /* width: 100%; */
+     margin: 0 !important;
+}
+.main{
+    /* border: 3px solid; */
+    /* border-color: red; */
+    /* width: 100%; */
+    padding: 5%;
+    text-align: center;
+    background-color: rgb(105, 104, 104);
+    color: #fff;
+}
+.one{
+    color: green;
+}
+.business{
+    display: flex;
+    gap: 20px;
+    padding: 25px;
+    justify-content: center;  
+}
+.card{
+    border: none;
+    border-radius: none;
+    box-shadow: 0 4px 12px rgba(10, 10, 10, 0.08);
+    border-radius: 4px;
+    transition: all 0.3 ease;
+}
+.card:hover{
+    box-shadow: 0 8px 20px rgba(10, 10, 10, 0.12);
+}
