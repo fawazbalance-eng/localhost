@@ -7,6 +7,71 @@
 body{
     margin: 0;
 }
+ /* Top info bar */
+  .topbar{
+    background-color: var(--dark-navy);
+    font-size: 0.9rem;
+  }
+  .topbar a, .topbar span{
+    color: #fff;
+    text-decoration: none;
+  }
+  .topbar .bi, .topbar svg{
+    color: var(--green);
+  }
+  .topbar .lang-select{
+    background-color: var(--green);
+    color: #fff;
+    font-weight: 600;
+    padding: 0.9rem 1.75rem;
+  }
+  /* Navbar */
+  .navbar-brand{
+    font-weight: 800;
+    font-size: 1.7rem;
+    color: #1a1a1a;
+  }
+  .navbar-brand .brand-day{
+    color: var(--green);
+  }
+  .brand-icon{
+    width: 42px;
+    height: 42px;
+    background: var(--green);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-right: 0.5rem;
+  }
+  .nav-link-custom{
+    font-weight: 600;
+    color: #1a1a1a !important;
+    margin: 0 0.9rem;
+  }
+  .nav-link-custom:hover{
+    border-bottom: 3px solid #8DC63F;
+  }
+  .btn-login-nav{
+    background-color: var(--green);
+    color: #fff;
+    font-weight: 600;
+    border-radius: 30px;
+    padding: 0.6rem 2rem;
+    border: none;
+  }
+  .btn-login-nav:hover{
+    color: #fff;
+    background-color: var(--green);
+    /* opacity: 0.9; */
+  }
+  .search-icon{
+    font-size: 1.3rem;
+    color: #1a1a1a;
+  }
 .container{
     /* border: 3px solid; */
     /* border-color: black; */
@@ -41,3 +106,82 @@ body{
 .card:hover{
     box-shadow: 0 8px 20px rgba(10, 10, 10, 0.12);
 }
+
+/* Footer */
+  .footer-top{
+    background-color: var(--dark-navy);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .footer-main{
+    background-color: var(--dark-navy);
+  }
+  .footer-bottom{
+    background-color: var(--dark-navy);
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .footer-heading{
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.4rem;
+  }
+  .footer-text{
+    color: #c7cdd9;
+    font-size: 1.05rem;
+  }
+  .footer-phone{
+    color: var(--green);
+    font-weight: 650;
+    font-size: 2rem;
+  }
+  .footer-logo-icon{
+    width: 60px;
+    height: 60px;
+    background: var(--green);
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.8rem;
+    font-weight: 700;
+  }
+  .footer-brand{
+    font-weight: 800;
+    font-size: 2.2rem;
+    color: #fff;
+  }
+  .footer-brand .brand-day{
+    color: var(--green);
+  }
+  .footer-desc{
+    color: #c7cdd9;
+    max-width: 420px;
+  }
+  .footer-col-title{
+    color: #fff;
+    font-weight: 500;
+    font-size: 1.3rem;
+  }
+  .footer-link{
+    color: #c7cdd9;
+    text-decoration: none;
+    display: block;
+    font-size: 1.05rem;
+  }
+  .footer-link:hover{
+    color: var(--green);
+  }
+  .footer-bottom-link{
+    color: #c7cdd9;
+    text-decoration: none;
+  }
+  .footer-bottom-link:hover{
+    color: var(--green);
+  }
+  .footer-credit{
+    color: #c7cdd9;
+  }
+  .footer-credit a{
+    color: var(--green);
+    text-decoration: none;
+  }
