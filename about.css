@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.all{
+  /* border: 10px solid; */
+  /* border-color: black; */
+  width: 100%;
+}
+.us{
+  /* border: 2px solid; */
+  /* border-color: red; */
+  padding: 5%;
+  text-align: center;
+  background-color: rgb(214, 214, 213);
+  color: #fff;
+  font-weight: bolder;
+}
+  .about-section {
+      padding: 60px 0;
+    }
+    .btn-contact {
+      background-color: #8cc63f;
+      color: #fff;
+      font-weight: 600;
+      padding: 10px 28px;
+      border: none;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .btn-contact:hover {
+      background-color: #7ab32e;
+      color: #fff;
+    }
+    .about-text p {
+      color: #555;
+      line-height: 1.7;
+      margin-bottom: 1rem;
+    }
+     .vmv-section {
+      padding: 60px 0;
+      background-color: #f8f9fa;
+    }
+    .vmv-section h3 {
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 20px; 
+      font-size: 1.75rem;
+    }
+    .vmv-section p {
+      color: #555;
+      line-height: 1.7;
+      font-size: 1rem;
+    }
+     .history-section {
+      background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%); /* dark blue gradient */
+      color: #fff;
+      padding: 80px 0;
+    }
+    .history-section h2 {
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .history-section .subtitle {
+      color: #d1d5db;
+      margin-bottom: 50px;
+    }
+    .timeline-date {
+      color: #a3e635; /* light green from image */
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 5px;
+    }
+    .timeline-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+    .timeline-item {
+      margin-bottom: 30px;
+    }
+    .timeline-item p {
+      color: #e5e7eb;
+      line-height: 1.6;
+      margin-bottom: 0;
+    }
+    .choose-section {
+      padding: 70px 0;
+      background-color: #f9fafb;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .section-title h2 {
+      font-weight: 700;
+      color: #333;
+    }
+    .section-title p {
+      color: #6b7280;
+      max-width: 600px;
+      margin: 10px auto 0;
+    }
+    .feature-card {
+      background: #fff;
+      border: 1px solid #1e1e1f;
+      padding: 30px 20px;
+      text-align: center; 
+      height: 100%;
+      box-shadow: 0px 6px 6px 3px #dad9d9;
+    }
+    .icon-circle {
+      width: 70px;
+      height: 70px;
+      background-color: #a3e635; /* green from image */
+      border-radius: 50%;
+      display: flex;
+      justify-content: right;
+      /* margin: 0 auto 20px; */
+      color: #fff;
+      font-size: 32px;
+    }
+    .feature-card h5 {
+      font-weight: 700;
+      color: #333;
+      margin-bottom: 12px;
+    }
+    .feature-card p {
+      color: #6b7280;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+     .callback-section {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%); /* blue gradient like image */
+      color: #fff;
+      padding: 70px 0;
+    }
+    .callback-section h4 {
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+    .callback-section p {
+      color: #e0e7ff;
+      line-height: 1.6;
+    }
+    .contact-link {
+      color: #fff;
+      text-decoration: underline;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+  text-decoration: underline solid 3px #24e43d; 
+
+    }
+    .form-control {
+      background-color: #fff;
+      border: none;
+      border-radius: 2px;
+      padding: 12px 15px;
+      margin-bottom: 15px;
+    }
+    .form-control::placeholder {
+      color: #9ca3af;
+    }
+    /* Submit is NOT a button tag */
+    .submit-input {
+      background-color: #a3e635; /* green from image */
+      color: #1e3a8a;
+      font-weight: 700;
+      border: none;
+      padding: 12px 30px;
+      cursor: pointer;
+      border-radius: 2px;
+      text-transform: uppercase;
+    }
+    .submit-input:hover {
+      background-color: #84cc16;
+    }
