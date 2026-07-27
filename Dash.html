@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loanday Dashboard</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="dash.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <div class="brand">
+    <svg class="icon icon-fill" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><text x="12" y="16.5" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">$</text></svg>
+    Loan<span class="day">day.</span>
+  </div>
+
+  <div class="switch-org-wrap dropdown">
+    <button class="btn-switch-org dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+      <span class="left">
+        <svg class="icon briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        Switch Organization
+      </span>
+    </button>
+    <ul class="dropdown-menu w-100">
+      <li><a class="dropdown-item" href="#">Organization 1</a></li>
+      <li><a class="dropdown-item" href="#">Organization 2</a></li>
+    </ul>
+  </div>
+
+  <ul class="nav flex-column">
+    <li class="nav-item">
+      <a class="nav-link active" href="#">
+        <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+        Dashboard
+      </a>
+    </li>
+  </ul>
+
+  <div class="nav-section-label">CUSTOMERS</div>
+  <ul class="nav flex-column">
+    <li class="nav-item"><a class="nav-link" href="#">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      Users
+    </a></li>
+    <li class="nav-item"><a class="nav-link" href="#">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" opacity="0"/><path d="M12 2 4 5v6c0 5 3.4 8.4 8 11 4.6-2.6 8-6 8-11V5l-8-3z"/><path d="M9 11l2 2 4-4"/></svg>
+      Guarantor
+    </a></li>
+    <li class="nav-item"><a class="nav-link" href="#">
+      <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+      Loans
+    </a></li>
+    <li class="nav-item"><a class="nav-link" href="#">
+      <svg class="icon" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M6 9v3a3 3 0 0 0 3 3h1"/><path d="M18 9v3a3 3 0 0 1-3 3h-1"/></svg>
+      Decision Models
+    </a></li>
+    <li class="nav-item"><a class="nav-link" href="#">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M19 9V6a2 2 0 0 0-2-2h-1.28a4 4 0 0 0-7.44 0H7a2 2 0 0 0-2 2v3"/><path d="M2 11h20v6a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3v-6z"/><circle cx="16" cy="14" r="1.5"/></svg>
+      Savings
+    </a></li>
+    <li class="nav-item"><a class="nav-link" href="#">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      Loan Requeset
+    </a></li>
+    <li class="nav-item"><a class="nav-link" href="#">
+      <svg class="icon" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a7 7 0 0 1 14 0v1"/><polyline points="16 11 18 13 22 9"/></svg>
+      Whitelist
+    </a></li>
+    <li class="nav-item"><a class="nav-link" href="#">
+      <svg class="icon" viewBox="0 0 24 24"><circle cx="10" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 12 0v1"/><path d="M17 3l4 4-4 4"/><path d="M14 7h7"/></svg>
+      Karma
+    </a></li>
+  </ul>
+</div>
+
+<div class="sec-1">
+<!-- Main -->
+<div class="main">
+  <div class="topbar">
+    <div class="search-box">
+      <input type="text" class="form-control" placeholder="Search...">
+    </div>
+    <a href="#" class="docs-link">Docs</a>
+    <svg class="icon bell" viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+    <img src="https://loandays.netlify.app/assets/user-icon-BS8rG2CE.png" class="avatar" alt="avatar">
+    <span class="user-name">Adedoyin</span>
+  </div>
+
+  <div class="content-area">
+    <div class="row g-4">
+      <div class="col-xl-3 col-md-6">
+        <div class="stat-card">
+          <div class="stat-icon purple">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="stat-label">USERS</div>
+          <div class="stat-value">282</div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-md-6">
+        <div class="stat-card">
+          <div class="stat-icon teal">
+            <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+          </div>
+          <div class="stat-label">ACTIVE USERS</div>
+          <div class="stat-value">97</div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-md-6">
+        <div class="stat-card">
+          <div class="stat-icon rose1">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          </div>
+          <div class="stat-label">USERS WITH LOANS</div>
+          <div class="stat-value">148</div>
+        </div>
+      </div>
+      <div class="col-xl-3 col-md-6">
+        <div class="stat-card">
+          <div class="stat-icon rose2">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M19 9V6a2 2 0 0 0-2-2h-1.28a4 4 0 0 0-7.44 0H7a2 2 0 0 0-2 2v3"/><path d="M2 11h20v6a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3v-6z"/><circle cx="16" cy="14" r="1.5"/></svg>
+          </div>
+          <div class="stat-label">USERS WITH SAVINGS</div>
+          <div class="stat-value">180</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="table-card">
+      <div class="table-responsive">
+        <table class="table custom-table">
+          <thead>
+            <tr>
+              <th>ORGANIZATION <svg class="icon" viewBox="0 0 24 24"><polyline points="8 9 12 5 16 9"/><polyline points="16 15 12 19 8 15"/></svg></th>
+              <th>USERNAME <svg class="icon" viewBox="0 0 24 24"><polyline points="8 9 12 5 16 9"/><polyline points="16 15 12 19 8 15"/></svg></th>
+              <th>EMAIL <svg class="icon" viewBox="0 0 24 24"><polyline points="8 9 12 5 16 9"/><polyline points="16 15 12 19 8 15"/></svg></th>
+              <th>PHONE NUMBER <svg class="icon" viewBox="0 0 24 24"><polyline points="8 9 12 5 16 9"/><polyline points="16 15 12 19 8 15"/></svg></th>
+              <th>DATE JOINED <svg class="icon" viewBox="0 0 24 24"><polyline points="8 9 12 5 16 9"/><polyline points="16 15 12 19 8 15"/></svg></th>
+              <th>STATUS <svg class="icon" viewBox="0 0 24 24"><polyline points="8 9 12 5 16 9"/><polyline points="16 15 12 19 8 15"/></svg></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Inrt</td>
+              <td>Leann Collier</td>
+              <td>leanncollier@roughies.com</td>
+              <td>(803) 498-3737</td>
+              <td>2024-01-25</td>
+              <td><span class="badge-status badge-active">Active</span></td>
+            </tr>
+            <tr>
+              <td>Ersum</td>
+              <td>Marietta Navarro</td>
+              <td>mariettanavarro@inrt.com</td>
+              <td>(992) 526-2709</td>
+              <td>2024-01-20</td>
+              <td><span class="badge-status badge-pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Comtext</td>
+              <td>Beard Diaz</td>
+              <td>bearddiaz@ersum.com</td>
+              <td>(917) 402-3318</td>
+              <td>2022-11-03</td>
+              <td><span class="badge-status badge-pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Rugstars</td>
+              <td>Sheena Barton</td>
+              <td>sheenabarton@comtext.com</td>
+              <td>(845) 279-6621</td>
+              <td>2023-03-16</td>
+              <td><span class="badge-status badge-active">Active</span></td>
+            </tr>
+            <tr>
+              <td>Rugstars</td>
+              <td>Mcbride Thomas</td>
+              <td>mcbridethomas@comtext.com</td>
+              <td>(891) 543-3774</td>
+              <td>2022-09-12</td>
+              <td><span class="badge-status badge-active">Active</span></td>
+            </tr>
+            <tr>
+              <td>Cemention</td>
+              <td>Hart Wynn</td>
+              <td>hartwynn@rugstars.com</td>
+              <td>(893) 536-3543</td>
+              <td>2021-08-07</td>
+              <td><span class="badge-status badge-pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Combot</td>
+              <td>Enid Massey</td>
+              <td>enidmassey@cemention.com</td>
+              <td>(865) 472-2789</td>
+              <td>2021-04-14</td>
+              <td><span class="badge-status badge-pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Cowtown</td>
+              <td>Beard Diaz</td>
+              <td>bearddiaz@combot.com</td>
+              <td>(930) 469-2894</td>
+              <td>2023-10-20</td>
+              <td><span class="badge-status badge-pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Ginkogene</td> 
+              <td>Sheena Barton</td>
+              <td>sheenabarton@cowtown.com</td>
+              <td>(833) 545-3186</td>
+              <td>2021-09-29</td>
+              <td><span class="badge-status badge-pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Telepark</td>
+              <td>Janine Valenzuela</td>
+              <td>janinevalenzuela@ginkogene.com</td>
+              <td>(904) 401-2166</td>
+              <td>2025-05-23</td>
+              <td><span class="badge-status badge-inactive">Inactive</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-footer">
+        <div class="showing-text">
+          Showing
+          <select class="form-select form-select-sm rows-select">     
+            <option>10</option>
+            <option>25</option>
+            <option>50</option>
+          </select>
+          out of 282
+        </div>
+        <nav class="pagination-nav">
+          <ul class="pagination pagination-sm mb-0">
+            <li class="page-item"><a class="page-link" href="#">&laquo;</a></li>
+            <li class="page-item"><a class="page-link" href="#">&lsaquo;</a></li>
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">&rsaquo;</a></li>
+            <li class="page-item"><a class="page-link" href="#">&raquo;</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
