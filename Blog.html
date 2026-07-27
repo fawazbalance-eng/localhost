@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog</title>
+    <link rel="stylesheet" href="blog.css" />
+    <!-- <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    /> -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+<style>
+    :root{
+    --green: #8DC63F;
+    --dark-navy: #1b2a4e;
+    --text-dark: #1a1a1a;
+  }
+  body{
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+  }
+  .nav-link{
+    font-weight: 600;
+  }
+</style>
+  </head>
+  <body>
+     <!-- Top Info Bar -->
+<div class="topbar d-flex flex-wrap justify-content-between align-items-center px-4 py-2">
+  <div class="d-flex flex-wrap align-items-center gap-4 py-1">
+    <span class="d-flex align-items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16" style="color:var(--green)">
+        <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"/>
+      </svg>
+      96 Ernser Vista Suite 437, NY US
+    </span>
+    <span class="d-flex align-items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16" style="color:var(--green)">
+        <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+      </svg>
+      (123) 456-78-910
+    </span>
+    <span class="d-flex align-items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16" style="color:var(--green)">
+        <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.809-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/>
+      </svg>
+      Info@colorlib.com
+    </span>
+  </div>
+  <div class="lang-select d-flex align-items-center gap-2 py-2">
+    ENGLISH
+    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+      <path d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+    </svg>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg py-3 px-4 bg-white">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="/Home.html">
+      <span class="brand-icon">$</span>
+      Loan<span class="brand-day">day.</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="/Home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="/About.html">About</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="/service.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="/Blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link nav-link-custom" href="#">Contact</a></li>
+        <li style="background-color: #8DC63F;padding: 0.3rem 0.3rem;border-radius: 25px;" class="nav-item ms-lg-3"><a class="btn btn-login-nav" style="font-weight: 650; color: #fff;" href="/login.html">Login</a></li>
+        <li class="nav-item ms-lg-3 d-flex align-items-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="search-icon bi bi-search" viewBox="0 0 16 16">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+          </svg>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <div class="House-div">
+      <div class="Place-1">
+        <div class="sub-h">
+          <img src="/asset/photo 1.jpg" alt="pic-H" class="blog-pic" />
+          <h5>Get Best Advertiser In Your Side Pocket</h5>
+          <div class="Cal-date">
+            <small>19th March, 2019</small>
+            <small>John Smith</small>
+          </div>
+          <p class="txt">
+            One of my favourite things I like to watch is the bloopers and
+            outtakes that are shown of mistakes made during
+          </p>
+          <button class="continue-but">CONTINUE READING</button>
+
+          <div class="line"></div>
+        </div>
+        <div class="sub-h">
+          <img src="/asset/photo-2.jpg" alt="pic-H" class="blog-pic" />
+          <h5>Internet Advertising Trends You Won't Be Disappointed</h5>
+          <div class="Cal-date">
+            <small>19th March, 2019</small>
+            <small>John Smith</small>
+          </div>
+          <p class="txt">
+            More than 1 billion people frequent the Internet daily. Americans
+            alone spent $69 billion buying things online in
+          </p>
+          <button class="continue-but">CONTINUE READING</button>
+
+          <div class="line"></div>
+        </div>
+
+        <!-- <div class="House-2"> -->
+        <div class="sub-h">
+          <img src="/asset/photo-3.jpg" alt="pic-H" class="blog-pic" />
+          <h5>Freelance Design Tricks How To Get Away With Murder</h5>
+          <div class="Cal-date">
+            <small>19th March, 2019</small>
+            <small>John Smith</small>
+          </div>
+          <p class="txt">
+            More than 1 billion people frequent the Internet daily. Americans
+            alone spent $69 billion buying things online in
+          </p>
+          <button class="continue-but">CONTINUE READING</button>
+
+          <div class="line"></div>
+        </div>
+        <div class="sub-h">
+          <img src="/asset/photo-4.jpg" alt="pic-H" class="blog-pic" />
+          <h5>Advertise No Matter If You Are Big Or Small</h5>
+          <div class="Cal-date">
+            <small>19th March, 2019</small>
+            <small>John Smith</small>
+          </div>
+          <p class="txt">
+            More than 1 billion people frequent the Internet daily. Americans
+            alone spent $69 billion buying things online in
+          </p>
+          <button class="continue-but">CONTINUE READING</button>
+          <div class="line"></div>
+
+          <div class="pagination mx-3">
+            <nav aria-label="...">
+              <ul class="pagination gap-3">
+                <li class="page-item rounded">
+                  <a href="#" class="text-black-50">Pre</a>
+                </li>
+                <li class="activee">
+                  <a class="text-light" href="#" aria-current="page">1</a>
+                </li>
+                <li class="page-x"><a class="text-black-50" href="#">2</a></li>
+                <li class="page-x"><a class="text-black-50" href="#">3</a></li>
+                <li class="page-item rounded">
+                  <a class="text-black-50" href="#">Next</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="place-2">
+        <h6 class="fw-bold mt-3">Search</h6>
+        <div class="search-bar">
+          <input type="search" placeholder="searching..." />
+          <button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              fill="currentColor"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.867-3.834zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+              />
+            </svg>
+          </button>
+        </div>
+        <div class="category">
+          <h6 class="fw-bold mt-5">Categories</h6>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item d-flex justify-content-between">
+              Finance
+              <span>18</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between">
+              Business
+              <span>2</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between">
+              Loan
+              <span>07</span>
+            </li>
+            <li class="list-group-item d-flex justify-content-between">
+              Consulting
+              <span>22</span>
+            </li>
+
+            <li class="list-group-item d-flex justify-content-between">
+              Credit
+              <span>19</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="recent">
+          <h6 class="fw-bold mt-5">Recent Posts</h6>
+
+          <div class="d-flex mb-3">
+            <img src="/asset/mini-photo2.jpg" width="80" class="me-3" />
+
+            <div>
+              <p class="think-p">Promote With Postcards</p>
+              <small>19th March, 2019</small>
+            </div>
+          </div>
+
+          <div class="d-flex mb-3">
+            <img src="/asset/mini-photo 1.jpg" width="80" class="me-3" />
+
+            <div>
+              <p class="think-p">Bidding Directories</p>
+              <small>19th March, 2019</small>
+            </div>
+          </div>
+          <div class="d-flex mb-3">
+            <img src="/asset/mini-photo3.jpg" width="80" class="me-3" />
+
+            <div>
+              <p class="think-p">kook 2 Directory Add Url</p>
+              <small>19th March, 2019</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="popular">
+          <h6 class="fw-bold mt-5">Popular Tag</h6>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-outline-secondary btn-sm m-1">
+              BUSINESS
+            </button>
+            <button class="btn btn-outline-secondary btn-sm m-1">
+              MARKETING
+            </button>
+            <button class="btn btn-outline-secondary btn-sm m-1">
+              PAYMENT
+            </button>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-outline-secondary btn-sm m-1">TRAVEL</button>
+            <button class="btn btn-outline-secondary btn-sm m-1">
+              FINANCE
+            </button>
+            <button class="btn btn-outline-secondary btn-sm m-1">VIDEOS</button>
+            <button class="btn btn-outline-secondary btn-sm m-1">IDEA</button>
+          </div>
+          <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-outline-secondary btn-sm m-1">UNIQUE</button>
+            <button class="btn btn-outline-secondary btn-sm m-1">MUSIC</button>
+            <button class="btn btn-outline-secondary btn-sm m-1">KEY</button>
+          </div>
+        </div>
+
+        <div class="follow">
+          <h4 class="fw-bold mt-5 mb-3">Follow Us</h4>
+
+          <div class="d-flex gap-3">
+            <a href="#" class="btn btn-primary rounded-circle">
+              <i class="bi bi-facebook"></i>
+            </a>
+
+            <a href="#" class="btn btn-info rounded-circle text-white">
+              <i class="bi bi-twitter"></i>
+            </a>
+
+            <a href="#" class="btn btn-primary rounded-circle">
+              <i class="bi bi-linkedin"></i>
+            </a>
+
+            <a href="#" class="btn btn-danger rounded-circle">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer -->
+<footer>
+  <!-- Offices / Contact strip -->
+  <div class="footer-top py-5">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <h5 class="footer-heading mb-3">New York Office</h5>
+          <p class="footer-text mb-0">917 Atlantic Lane, Strongsville, NY, United State</p>
+        </div>
+        <div class="col-lg-4">
+          <h5 class="footer-heading mb-3">New Jersey Office</h5>
+          <p class="footer-text mb-0">1 Walnut Court, East Orange, NJ, United State</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <h5 class="footer-heading mb-3">Contact Us Now!</h5>
+          <p class="footer-phone mb-0">(+12) 345-678-910</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main footer -->
+  <div class="footer-main py-5">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row gy-5">
+        <div class="col-lg-4">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <span class="footer-logo-icon">$</span>
+            <span class="footer-brand">Loan<span class="brand-day">day.</span></span>
+          </div>
+          <p class="footer-desc">Please remember though that how far you go is up to you. There is no substitute for your own work and effort in succeeding in this business.</p>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6 class="footer-col-title mb-4">Services</h6>
+          <a href="#" class="footer-link mb-3">Personal Loans</a>
+          <a href="#" class="footer-link mb-3">Business Loans</a>
+          <a href="#" class="footer-link mb-3">Online Cash Loans</a>
+          <a href="#" class="footer-link">Cash Advance</a>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h6 class="footer-col-title mb-4">Socials</h6>
+          <a href="#" class="footer-link mb-3">Facebook</a>
+          <a href="#" class="footer-link mb-3">Instagram</a>
+          <a href="#" class="footer-link mb-3">Twitter</a>
+          <a href="#" class="footer-link">Skype</a>
+        </div>
+        <div class="col-lg-4 col-md-4">
+          <h6 class="footer-col-title mb-4">Open Hours</h6>
+          <p class="footer-text">We work all days a week, Please contact us for any inquiry.</p>
+          <p class="footer-text mb-2">Monday - Friday: 11:00 am - 8:00 pm</p>
+          <p class="footer-text mb-2">Saturday: 10:00 am - 6:00 pm</p>
+          <p class="footer-text mb-0">Sunday: 11:00 am - 6:00 pm</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom py-4">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="row align-items-center gy-3">
+        <div class="col-lg-6">
+          <a href="#" class="footer-bottom-link">Terms of use</a>
+          <span class="footer-bottom-link mx-2">|</span>
+          <a href="#" class="footer-bottom-link">Privacy Policy</a>
+          <span class="footer-bottom-link mx-2">|</span>
+          <a href="#" class="footer-bottom-link">Community</a>
+        </div>
+        <div class="col-lg-6 text-lg-end footer-credit">
+          Copyright &copy;2026 All rights reserved | This template is made with <span style="color:#e0525c;">&#9829;</span> by <a href="#">Femado</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+  </body>
+</html>
